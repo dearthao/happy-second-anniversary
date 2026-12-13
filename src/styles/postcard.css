@@ -266,8 +266,8 @@ body {
   left: 50%;
   top: 52%;
   transform: translate(-50%, -50%);
-  width: clamp(52px, 9.8cqi, 66px);
-  height: clamp(52px, 9.8cqi, 66px);
+  width: clamp(72px, 13.5cqi, 92px);
+  height: clamp(72px, 13.5cqi, 92px);
   border-radius: 50%;
   border: 2px solid rgba(255, 232, 224, 0.45);
   background: radial-gradient(circle at 35% 30%, #d45252 0%, var(--crimson) 62%, #8e2828 100%);
@@ -283,8 +283,8 @@ body {
 }
 
 .wax-seal svg {
-  width: clamp(20px, 4cqi, 26px);
-  height: clamp(20px, 4cqi, 26px);
+  width: clamp(36px, 6.8cqi, 46px);
+  height: clamp(36px, 6.8cqi, 46px);
 }
 
 .wax-seal:hover {

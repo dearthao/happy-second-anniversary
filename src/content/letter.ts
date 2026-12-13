@@ -36,7 +36,7 @@ export const CARD_CONFIG = {
   /** Subtle cream pill shown near the top of the cover artwork */
   coverBadge: 'Happy 2nd Anniversary',
   /** Envelope front greeting */
-  envelopeTo: 'To Thanh Thảo',
+  envelopeTo: 'To Thanh Thảo ❤️',
 };
 
 /**
